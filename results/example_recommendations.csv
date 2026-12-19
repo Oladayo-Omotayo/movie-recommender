@@ -1,0 +1,11 @@
+rank,movieId,title,genres,predicted_rating,train_ratings
+1,296,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller,4.066,257
+2,1246,Dead Poets Society (1989),Drama,4.039,64
+3,1219,Psycho (1960),Crime|Horror,4.026,70
+4,1206,"Clockwork Orange, A (1971)",Crime|Drama|Sci-Fi|Thriller,4.026,101
+5,50,"Usual Suspects, The (1995)",Crime|Mystery|Thriller,4.022,171
+6,2502,Office Space (1999),Comedy|Crime,4.022,70
+7,1197,"Princess Bride, The (1987)",Action|Adventure|Comedy|Fantasy|Romance,4.021,112
+8,3996,"Crouching Tiger, Hidden Dragon (Wo hu cang long) (2000)",Action|Drama|Romance,4.019,90
+9,3949,Requiem for a Dream (2000),Drama,4.018,75
+10,2329,American History X (1998),Crime|Drama,4.017,100

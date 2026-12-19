@@ -1,0 +1,10 @@
+# Downloaded MovieLens data — never commit (see README for licence/attribution)
+data/
+*.zip
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/

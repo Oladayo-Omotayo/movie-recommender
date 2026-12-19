@@ -1,0 +1,200 @@
+{
+  "dataset": "MovieLens ml-latest-small (GroupLens)",
+  "split": {
+    "method": "per-user random 80/20",
+    "random_state": 42,
+    "train_ratings": 80672,
+    "test_ratings": 20164,
+    "ranking_candidates_min_train_ratings": 5,
+    "ranking_candidate_movies": 3223,
+    "relevance_threshold": 4.0
+  },
+  "eda": {
+    "ratings": 100836,
+    "users": 610,
+    "movies_rated": 9724,
+    "movies_in_catalog": 9742,
+    "movies_in_catalog_with_no_ratings": 18,
+    "sparsity_pct": 98.30003169443864,
+    "rating_mean": 3.501556983616962,
+    "rating_median": 3.5,
+    "share_ratings_at_least_4": 0.4817723828791305,
+    "ratings_per_user_median": 70.5,
+    "ratings_per_user_min": 20,
+    "ratings_per_user_max": 2698,
+    "ratings_per_movie_median": 3.0,
+    "ratings_per_movie_max": 329,
+    "share_movies_with_at_most_5_ratings": 0.6639243109831345,
+    "share_of_all_ratings_from_top10_movies": 0.0265778095124757,
+    "rating_date_min": "1996-03-29",
+    "rating_date_max": "2018-09-24",
+    "top_genres": {
+      "Drama": 4361,
+      "Comedy": 3756,
+      "Thriller": 1894,
+      "Action": 1828,
+      "Romance": 1596
+    },
+    "most_rated_movie": "Forrest Gump (1994)"
+  },
+  "svd_explained_variance_ratio_sum": 0.4829542934894562,
+  "models": {
+    "Popularity baseline": {
+      "rmse": 0.967208336998167,
+      "mae": 0.7510774979584748,
+      "test_coverage_pct": 100.0,
+      "precision_at_10": 0.11291390728476824,
+      "recall_at_10": 0.09519370891518826,
+      "ndcg_at_10": 0.1495479897096366,
+      "users_evaluated": 604,
+      "catalog_coverage_pct": 1.7375116351225566,
+      "mean_train_ratings_of_recommended": 197.68526490066225,
+      "median_train_ratings_of_recommended": 189.0
+    },
+    "User-based CF": {
+      "rmse": 0.9022767532190993,
+      "mae": 0.6899196193748418,
+      "test_coverage_pct": 90.6516564173775,
+      "precision_at_10": 0.09602649006622517,
+      "recall_at_10": 0.0814573300470202,
+      "ndcg_at_10": 0.12682116642546984,
+      "users_evaluated": 604,
+      "catalog_coverage_pct": 5.646912814148309,
+      "mean_train_ratings_of_recommended": 129.87367549668875,
+      "median_train_ratings_of_recommended": 112.0
+    },
+    "Item-item CF": {
+      "rmse": 0.8849781159536716,
+      "mae": 0.6693904667389201,
+      "test_coverage_pct": 87.76532434040864,
+      "precision_at_10": 0.04917218543046358,
+      "recall_at_10": 0.04974219706565114,
+      "ndcg_at_10": 0.06590949315319565,
+      "users_evaluated": 604,
+      "catalog_coverage_pct": 26.155755507291342,
+      "mean_train_ratings_of_recommended": 79.72566225165563,
+      "median_train_ratings_of_recommended": 62.0
+    },
+    "Matrix factorisation (SVD-50)": {
+      "rmse": 0.9253075609297978,
+      "mae": 0.7161624896410462,
+      "test_coverage_pct": 100.0,
+      "precision_at_10": 0.11556291390728476,
+      "recall_at_10": 0.10872607866907384,
+      "ndcg_at_10": 0.16150993540932754,
+      "users_evaluated": 604,
+      "catalog_coverage_pct": 17.68538628606888,
+      "mean_train_ratings_of_recommended": 122.11158940397351,
+      "median_train_ratings_of_recommended": 109.0
+    }
+  },
+  "example": {
+    "model": "Matrix factorisation (SVD-50)",
+    "userId": 86,
+    "train_ratings_by_user": 56,
+    "highly_rated_in_train": [
+      {
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "rating": 4.5
+      },
+      {
+        "title": "Shawshank Redemption, The (1994)",
+        "rating": 4.5
+      },
+      {
+        "title": "Mission: Impossible (1996)",
+        "rating": 4.5
+      },
+      {
+        "title": "Sliding Doors (1998)",
+        "rating": 4.5
+      },
+      {
+        "title": "Matrix, The (1999)",
+        "rating": 4.5
+      }
+    ],
+    "recommendations": [
+      {
+        "rank": 1,
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "predicted_rating": 4.066,
+        "train_ratings": 257
+      },
+      {
+        "rank": 2,
+        "movieId": 1246,
+        "title": "Dead Poets Society (1989)",
+        "genres": "Drama",
+        "predicted_rating": 4.039,
+        "train_ratings": 64
+      },
+      {
+        "rank": 3,
+        "movieId": 1219,
+        "title": "Psycho (1960)",
+        "genres": "Crime|Horror",
+        "predicted_rating": 4.026,
+        "train_ratings": 70
+      },
+      {
+        "rank": 4,
+        "movieId": 1206,
+        "title": "Clockwork Orange, A (1971)",
+        "genres": "Crime|Drama|Sci-Fi|Thriller",
+        "predicted_rating": 4.026,
+        "train_ratings": 101
+      },
+      {
+        "rank": 5,
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "predicted_rating": 4.022,
+        "train_ratings": 171
+      },
+      {
+        "rank": 6,
+        "movieId": 2502,
+        "title": "Office Space (1999)",
+        "genres": "Comedy|Crime",
+        "predicted_rating": 4.022,
+        "train_ratings": 70
+      },
+      {
+        "rank": 7,
+        "movieId": 1197,
+        "title": "Princess Bride, The (1987)",
+        "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+        "predicted_rating": 4.021,
+        "train_ratings": 112
+      },
+      {
+        "rank": 8,
+        "movieId": 3996,
+        "title": "Crouching Tiger, Hidden Dragon (Wo hu cang long) (2000)",
+        "genres": "Action|Drama|Romance",
+        "predicted_rating": 4.019,
+        "train_ratings": 90
+      },
+      {
+        "rank": 9,
+        "movieId": 3949,
+        "title": "Requiem for a Dream (2000)",
+        "genres": "Drama",
+        "predicted_rating": 4.018,
+        "train_ratings": 75
+      },
+      {
+        "rank": 10,
+        "movieId": 2329,
+        "title": "American History X (1998)",
+        "genres": "Crime|Drama",
+        "predicted_rating": 4.017,
+        "train_ratings": 100
+      }
+    ]
+  }
+}
